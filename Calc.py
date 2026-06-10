@@ -37,10 +37,8 @@ while cal == True:
 |_____________________|
 """)
     n1 = float(input("What is your first number? "))
-    print("+")
-    print("-")
-    print("*")
-    print("/")
+    for op in ops:
+        print(op)
     con = "Y"
     while con == "Y":
         op = input("What operation would you like to perform? ")
